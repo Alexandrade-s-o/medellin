@@ -1,0 +1,5 @@
+{
+  "name": "Medellín Mágica - Guía Turística",
+  "description": "Explora la ciudad de la eterna primavera con nuestro mapa interactivo y guía inteligente.",
+  "requestFramePermissions": ["geolocation"]
+}
